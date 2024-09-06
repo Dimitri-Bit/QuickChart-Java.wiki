@@ -40,7 +40,7 @@ When creating a chart dataset we're using the java [builder pattern](https://www
 
 The `.data()` method only accepts an array of `DataPoint` objects, but since we're using Integers we can use a helper method to convert them into DataPoints. The `DataPointHelper.dataPoints()` method accepts an array of generics.
 
-Why does data need to be in a DataPoint object? Take a look at [DataPoints]()
+Why does data need to be in a DataPoint object? Take a look at [DataPoints](https://github.com/Dimitri-Bit/QuickChart-Java/wiki/DataPoints)
 
 ## Data
 After making our datasets we need to wrap it in a `Data` object.
