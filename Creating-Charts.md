@@ -99,4 +99,9 @@ try {
 The rest of the methods:
 - `setWidth` sets the chart width
 - `setHeight` sets the chart height
-- `setDevicePixelRatio` 
+- `setDevicePixelRatio` Device pixel ratio of the output. Image width and height are multiplied by this value. Defaults to 2.0
+- `setBackgroundColor` sets the background color
+- `setVersion` sets the version
+- `setHost` if you are self hosting and not using quickchart.io
+- `setPath` defaults to the `/chart` path
+- `schema` defaults to http
