@@ -26,7 +26,7 @@ public class Main {
 Here we are representing a radar chart, lets go and explain some things.
 
 ## Interfaces
-The first thing you have probably noticed is that we are using interfaces and their implementations instead of objects directly. You can see the reasoning behind this [here]()
+The first thing you have probably noticed is that we are using interfaces and their implementations instead of objects directly. You can see the reasoning behind this [here](https://github.com/Dimitri-Bit/QuickChart-Java/wiki/Creating-Your-Own-Properties)
 
 ## Datasets
 
